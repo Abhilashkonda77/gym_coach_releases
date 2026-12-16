@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GymCoach — Personalized Offline Fitness & Workout Coach</title>
+  <style>
+    :root {
+      --bg: #0d0f12;
+      --card: #161a20;
+      --border: #262c36;
+      --primary: #c6ff33;
+      --secondary: #10b981;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 24px 16px 64px;
+    }
+    .container { max-width: 720px; margin: 0 auto; }
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+      margin-bottom: 20px;
+    }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .pill {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(198, 255, 51, 0.12);
+      color: var(--primary);
+      border: 1px solid rgba(198, 255, 51, 0.3);
+    }
+    .pill.green {
+      background: rgba(16, 185, 129, 0.12);
+      color: var(--secondary);
+      border-color: rgba(16, 185, 129, 0.3);
+    }
+    h1 { font-size: 28px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 8px; }
+    .sub { color: var(--muted); font-size: 15px; margin-bottom: 22px; }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+    .stat {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px;
+      text-align: center;
+    }
+    .stat .val {
+      font-size: 20px;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      color: var(--primary);
+    }
+    .stat .lbl { font-size: 12px; color: var(--muted); }
+    .cta-group { display: flex; flex-direction: column; gap: 10px; }
+    .btn-primary {
+      display: block;
+      text-align: center;
+      background: var(--primary);
+      color: #0d0f12;
+      font-weight: 800;
+      font-size: 16px;
+      padding: 15px 20px;
+      border-radius: 14px;
+      text-decoration: none;
+    }
+    .store-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .btn-store {
+      display: block;
+      text-align: center;
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 12px;
+      border-radius: 12px;
+      text-decoration: none;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+      margin-bottom: 16px;
+    }
+    h2 { font-size: 17px; margin-bottom: 10px; }
+    ul { padding-left: 18px; color: var(--muted); font-size: 14px; }
+    li { margin-bottom: 6px; }
+    code {
+      display: block;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 10px;
+      border-radius: 10px;
+      font-size: 11px;
+      word-break: break-all;
+      color: var(--secondary);
+      margin-top: 8px;
+    }
+    @media (max-width: 520px) { .store-row { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <div class="badge-row">
+        <span class="pill" id="version-pill">v1.0.0 • Android 8.0+</span>
+        <span class="pill green">100% Offline • Zero Ads</span>
+      </div>
+      <h1>GymCoach</h1>
+      <p class="sub">
+        Personalized Mon–Sun workout & nutrition blueprint, guided rest timer, anatomical exercise animations, soreness-aware recovery guidance, and interactive progress charts.
+      </p>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="val" id="dl-count">—</div>
+          <div class="lbl">Total Downloads</div>
+        </div>
+        <div class="stat">
+          <div class="val">2.3 MB</div>
+          <div class="lbl">APK Size</div>
+        </div>
+        <div class="stat">
+          <div class="val">Offline</div>
+          <div class="lbl">No Account Needed</div>
+        </div>
+      </div>
+
+      <div class="cta-group">
+        <a class="btn-primary" id="apk-link" href="https://github.com/Abhilashkonda77/gym_coach_releases/releases/latest/download/GymCoach-v1.0.0.apk">
+          ⬇ Download Direct APK (GitHub Release)
+        </a>
+        <div class="store-row">
+          <a class="btn-store" href="https://www.indusappstore.com/" target="_blank" rel="noopener">
+            Indus Appstore (Coming Soon)
+          </a>
+          <a class="btn-store" href="https://galaxystore.samsung.com/" target="_blank" rel="noopener">
+            Samsung Galaxy Store (Coming Soon)
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>How to Install the Direct APK</h2>
+      <ul>
+        <li>Tap <strong>Download Direct APK</strong> above to download <code>GymCoach-v1.0.0.apk</code>.</li>
+        <li>Open the downloaded file from your browser notifications or Files app.</li>
+        <li>If prompted, tap <strong>Settings → Allow from this source</strong>, then tap <strong>Install</strong>.</li>
+      </ul>
+      <p style="font-size:12px;color:var(--muted);margin-top:10px;">Verified Release SHA-256 Checksum:</p>
+      <code>c839c911549bd1bca890a119ad2ae40e4714516a2146b807dbddcde6887e8e84</code>
+    </div>
+
+    <div class="card" id="privacy">
+      <h2>Privacy Policy</h2>
+      <p style="color:var(--muted);font-size:14px;">
+        GymCoach works completely offline and requests zero network permissions. Your profile, body weight, workout sessions, meal logs, and recovery check-ins remain stored exclusively on your device and are never collected, transmitted, or shared with any third party.
+      </p>
+    </div>
+  </div>
+
+  <script>
+    fetch("https://api.github.com/repos/Abhilashkonda77/gym_coach_releases/releases")
+      .then(r => r.json())
+      .then(releases => {
+        let total = 0;
+        let latestUrl = null;
+        let latestTag = null;
+        releases.forEach((rel, idx) => {
+          (rel.assets || []).forEach(asset => {
+            total += asset.download_count || 0;
+            if (idx === 0 && asset.name.endsWith(".apk")) {
+              latestUrl = asset.browser_download_url;
+              latestTag = rel.tag_name;
+            }
+          });
+        });
+        document.getElementById("dl-count").textContent = total.toLocaleString();
+        if (latestUrl) document.getElementById("apk-link").href = latestUrl;
+        if (latestTag) document.getElementById("version-pill").textContent = `${latestTag} • Android 8.0+`;
+      })
+      .catch(() => {
+        document.getElementById("dl-count").textContent = "Live on GitHub";
+      });
+  </script>
+</body>
+</html>
